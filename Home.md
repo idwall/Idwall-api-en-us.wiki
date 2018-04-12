@@ -5,7 +5,7 @@
 - [1.3. Reports ‐ Validations](https://github.com/idwall/Idwall-api-en-us/wiki/1.3.-Reports---Validations)
 - [1.4. Reports ‐ Data](https://github.com/idwall/Idwall-api-en-us/wiki/1.4.-Reports---Data)
 - [1.5. Reports ‐ Queries](https://github.com/idwall/Idwall-api-en-us/wiki/1.5.-Reports-Queries)
-- [1.6. Reports - Parameters](https://github.com/idwall/Idwall-api-en-us/wiki/1.6.-Reports-Parameterss)
+- [1.6. Reports - Parameters](https://github.com/idwall/Idwall-api-en-us/wiki/1.6.-Reports-Parameters)
 - [1.7. Reports - List](https://github.com/idwall/Idwall-api-en-us/wiki/1.7.-Reports---List)
 - [2. Companies and People](https://github.com/idwall/Idwall-api-en-us/wiki/2.-Companies-and-People)
 - [2.1. People - List](https://github.com/idwall/Idwall-api-en-us/wiki/2.1.-People---List)
