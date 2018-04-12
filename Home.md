@@ -10,7 +10,7 @@
 - [2. Companies and People](https://github.com/idwall/Idwall-api-en-us/wiki/2.-Companies-and-People)
 - [2.1. People - List](https://github.com/idwall/Idwall-api-en-us/wiki/2.1.-People---List)
 - [2.2. People - Detail](https://github.com/idwall/Idwall-api-en-us/wiki/2.2.-People--Detail)
-- [2.3. Companies ‐ List](https://github.com/idwall/Idwall-api-en-us/wiki/2.3.-Company--List)
+- [2.3. Companies ‐ List](https://github.com/idwall/Idwall-api-en-us/wiki/2.3.-Companies---List)
 - [2.4. Companies - Detail](https://github.com/idwall/Idwall-api-en-us/wiki/2.4.-Companies--Detail)
 - [3. Report Settings](https://github.com/idwall/Idwall-api-en-us/wiki/3.-Report-Settings)
 - [3.1. Reports Configurations ‐ List](https://github.com/idwall/Idwall-api-en-us/wiki/3.1.-Report-Configurations-List)
