@@ -17,6 +17,6 @@
 - [3.2. Reports Configurations ‐ Detail](https://github.com/idwall/Idwall-api-en-us/wiki/3.2.-Report-Configuration-Detail)
 - [4. Webhooks](https://github.com/idwall/idwall-api-en-us/wiki/4.-Webhooks)
 - [5. Status](https://github.com/idwall/Idwall-api-en-us/wiki/5.-Status---%5Beng.-ver.%5D)
-- [5. Status ‐ Sources](https://github.com/idwall/Idwall-api-en-us/wiki/5.1.-Status---Sources)
-- [5. Status ‐ Reports](https://github.com/idwall/Idwall-api-en-us/wiki/5.2.--Status-Reports)
+- [5.1. Status ‐ Sources](https://github.com/idwall/Idwall-api-en-us/wiki/5.1.-Status---Sources)
+- [5.2. Status ‐ Reports](https://github.com/idwall/Idwall-api-en-us/wiki/5.2.--Status-Reports)
 - [6. Usuario](https://github.com/idwall/Idwall-api-en-us/wiki/6.-Users)
