@@ -1,4 +1,4 @@
-- [0. Intro](https://github.com/idwall/idwall-api-en-us/wiki/0.-Introdu%C3%A7%C3%A3o)
+- [0. Intro](https://github.com/idwall/Idwall-api-en-us/wiki/0.-Intro)
 - [1. Reports](https://github.com/idwall/Idwall-api-en-us/wiki/1.-Reports)
 - [1.1. Reports - New](https://github.com/idwall/Idwall-api-en-us/wiki/1.1.-New-Report)
 - [1.2. Reports - Overview](https://github.com/idwall/Idwall-api-en-us/wiki/1.2.-Reports---Overview)
